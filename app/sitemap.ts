@@ -42,6 +42,11 @@ const LASTMOD: Record<string, string> = {
   "/city-services/architectural-scale-models-bengaluru": "2026-11-10",
   "/city-services/architectural-scale-models-navi-mumbai": "2026-11-10",
   "/city-services/architectural-scale-models-pune": "2026-11-10",
+  "/city-services/drone-shoots-mumbai": "2026-12-06",
+  "/city-services/drone-shoots-delhi-ncr": "2026-12-06",
+  "/city-services/drone-shoots-navi-mumbai": "2026-12-06",
+  "/city-services/drone-shoots-pune": "2026-12-06",
+  "/city-services/drone-shoots-jaipur": "2026-12-06",
 };
 
 const FALLBACK_DATE = new Date("2026-02-10");

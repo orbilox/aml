@@ -1122,6 +1122,33 @@ export default function DroneShootsClient() {
             </div>
           </div>
         </section>
+        {/* ── CITIES ── */}
+        <section className="py-16 bg-white border-t border-gray-100">
+          <div className="container mx-auto px-6">
+            <h3 className="text-xl font-bold text-black mb-4">
+              Drone Shoots &amp; Location AV — By City
+            </h3>
+            <ul className="space-y-2">
+              {[
+                { href: "/city-services/drone-shoots-mumbai", title: "Mumbai" },
+                { href: "/city-services/drone-shoots-delhi-ncr", title: "Delhi NCR" },
+                { href: "/city-services/drone-shoots-bengaluru", title: "Bengaluru" },
+                { href: "/city-services/drone-shoots-navi-mumbai", title: "Navi Mumbai" },
+                { href: "/city-services/drone-shoots-pune", title: "Pune" },
+                { href: "/city-services/drone-shoots-jaipur", title: "Jaipur" },
+              ].map((c) => (
+                <li key={c.href}>
+                  <Link
+                    href={c.href}
+                    className="text-gray-600 hover:text-yellow-500 transition-colors"
+                  >
+                    Drone Shoots &amp; Location AV {c.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
       </main>
 
       {/* Video Modal */}

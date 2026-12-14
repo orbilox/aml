@@ -19,10 +19,25 @@ import InteriorCinematicWalkthroughGuideArticle from "@/app/blog/articles/Interi
 import RenderingServicesGuideArticle from "@/app/blog/articles/RenderingServicesGuideArticle";
 import VrVsWalkthroughArticle from "@/app/blog/articles/VrVsWalkthroughArticle";
 import WalkthroughCostGuideArticle from "@/app/blog/articles/WalkthroughCostGuideArticle";
+import LocationAvGuideArticle from "@/app/blog/articles/LocationAvGuideArticle";
+import LaunchAssetsChecklistArticle from "@/app/blog/articles/LaunchAssetsChecklistArticle";
+import ContentCalendar2027Article from "@/app/blog/articles/ContentCalendar2027Article";
 
 export default function BlogDetailClient({ slug }: { slug: string }) {
   const post = getPostBySlug(slug);
   if (!post) notFound();
+
+  if (slug === "location-av-real-estate-india-guide") {
+    return <LocationAvGuideArticle post={post} />;
+  }
+
+  if (slug === "real-estate-launch-visual-assets-timeline-india") {
+    return <LaunchAssetsChecklistArticle post={post} />;
+  }
+
+  if (slug === "real-estate-marketing-content-calendar-2027-india") {
+    return <ContentCalendar2027Article post={post} />;
+  }
 
   if (slug === "3d-walkthrough-video-cost-india-pricing-guide") {
     return <WalkthroughCostGuideArticle post={post} />;
@@ -2654,9 +2669,9 @@ function ScaleModelMakingGuideArticle({
 
       {/* Hero */}
       <section className="relative bg-black pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 opacity-40">
           <img
-            src="/images/services/architectural-scale-models/1.jpg"
+            src={post.thumbnail}
             alt="Scale model making in India — architectural miniature by Alliance Media Labs"
             className="w-full h-full object-cover"
           />
@@ -3733,9 +3748,9 @@ function RealEstateMarketingVideosArticle({
 
       {/* Hero */}
       <section className="relative bg-black pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 opacity-40">
           <img
-            src="/images/services/3d-walkthrough-videos/1.jpg"
+            src={post.thumbnail}
             alt="Real estate marketing videos — 7 types for Indian developers"
             className="w-full h-full object-cover"
           />
@@ -4759,9 +4774,9 @@ function BestScaleModelCompanyArticle({
 
       {/* Hero */}
       <section className="relative bg-black pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 opacity-40">
           <img
-            src="/images/services/architectural-scale-models/1.jpg"
+            src={post.thumbnail}
             alt="Best architectural scale model company India — Alliance Media Labs"
             className="w-full h-full object-cover"
           />
@@ -5288,9 +5303,9 @@ function ScaleModelPriceArticle({
 
       {/* Hero */}
       <section className="relative bg-black pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 opacity-40">
           <img
-            src="/images/services/architectural-scale-models/1.jpg"
+            src={post.thumbnail}
             alt="Architectural scale model price India 2026 — Alliance Media Labs"
             className="w-full h-full object-cover"
           />
@@ -5865,9 +5880,9 @@ function NRIRemoteBuyersArticle({
 
       {/* Hero */}
       <section className="relative bg-black pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 opacity-40">
           <img
-            src="/images/services/3d-walkthrough-videos/1.jpg"
+            src={post.thumbnail}
             alt="How to sell property to NRI buyers who can't visit India — Alliance Media Labs"
             className="w-full h-full object-cover"
           />
@@ -6343,9 +6358,9 @@ function ConstructionDelayTrustArticle({
 
       {/* Hero */}
       <section className="relative bg-black pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 opacity-40">
           <img
-            src="/images/portfolio/construction-updates/pyramid-alban-gurugram.png"
+            src={post.thumbnail}
             alt="Construction delay buyer trust India — Alliance Media Labs"
             className="w-full h-full object-cover"
           />
@@ -6807,9 +6822,9 @@ function PremiumDifferentiationArticle({
 
       {/* Hero */}
       <section className="relative bg-black pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 opacity-40">
           <img
-            src="/images/home/3.jpg"
+            src={post.thumbnail}
             alt="Premium real estate marketing differentiation India — Alliance Media Labs"
             className="w-full h-full object-cover"
           />
@@ -7211,9 +7226,9 @@ function ScaleModelSalesGalleryArticle({
 
       {/* Hero */}
       <section className="relative bg-black pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 opacity-40">
           <img
-            src="/images/services/architectural-scale-models/2.jpg"
+            src={post.thumbnail}
             alt="Scale model in a real estate sales gallery — Alliance Media Labs"
             className="w-full h-full object-cover"
           />
@@ -7580,7 +7595,7 @@ function BuyerPsychologyArticle({
 
       {/* Hero */}
       <section className="relative bg-black pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-20">
+        <div className="absolute inset-0 opacity-40">
           <img
             src={post.thumbnail}
             alt={post.title}

@@ -5,15 +5,18 @@ import { config as vrConfig } from "./service-configs/virtual-reality-tours";
 import { cities as vrCities } from "./cities/virtual-reality-tours.cities";
 import { config as scaleModelConfig } from "./service-configs/architectural-scale-models";
 import { cities as scaleModelCities } from "./cities/architectural-scale-models.cities";
+import { config as droneConfig } from "./service-configs/drone-shoots";
+import { cities as droneCities } from "./cities/drone-shoots.cities";
 
 // Add one line here per service as it's rolled out.
 const SERVICE_CONFIGS: Record<string, CityServiceTemplateConfig> = {
   [walkthroughConfig.serviceSlug]: walkthroughConfig,
   [vrConfig.serviceSlug]: vrConfig,
   [scaleModelConfig.serviceSlug]: scaleModelConfig,
+  [droneConfig.serviceSlug]: droneConfig,
 };
 
-const ALL_CITIES: CityServicePageData[] = [...walkthroughCities, ...vrCities, ...scaleModelCities];
+const ALL_CITIES: CityServicePageData[] = [...walkthroughCities, ...vrCities, ...scaleModelCities, ...droneCities];
 
 export function getCityPageData(fullSlug: string): CityServicePageData | undefined {
   return ALL_CITIES.find((c) => c.fullSlug === fullSlug);
