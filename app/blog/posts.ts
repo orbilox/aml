@@ -23,7 +23,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-12-26",
     readTime: "7 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/home/3.jpg",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (27).png",
     tags: [
       "Real Estate Marketing Calendar",
       "Real Estate Marketing India",
@@ -43,7 +43,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-12-14",
     readTime: "7 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/home/2.jpg",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (26).png",
     tags: [
       "Real Estate Launch Checklist",
       "Real Estate Marketing India",
@@ -63,7 +63,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-12-06",
     readTime: "8 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/portfolio/location-av/altura-dxp-92-gurugram.png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (25).png",
     tags: [
       "Location AV",
       "Drone Shoots Real Estate",
@@ -203,8 +203,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-09-26",
     readTime: "9 min read",
     author: "Alliance Media Labs Team",
-    thumbnail:
-      "/images/portfolio/interior-cinematic-walkthrough/hero-homes-ludhiana.jpg",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (37).png",
     tags: [
       "Interior Cinematic Walkthrough",
       "Luxury Interior Video",
@@ -324,7 +323,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-07-25",
     readTime: "12 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (11).png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (38).png",
     tags: [
       "Portfolio Marketing",
       "Real Estate Developer",
@@ -365,7 +364,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-07-05",
     readTime: "9 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (13).png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (31).png",
     tags: [
       "Scale Model Sales Gallery",
       "Experience Centre Design",
@@ -384,7 +383,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-06-28",
     readTime: "9 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (14).png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (29).png",
     tags: [
       "Premium Real Estate Marketing",
       "Interior Cinematic Walkthrough",
@@ -404,7 +403,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-06-22",
     readTime: "10 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (15).png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (28).png",
     tags: [
       "NRI Real Estate",
       "Remote Property Buyers",
@@ -464,7 +463,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-05-25",
     readTime: "7 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (18).png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (30).png",
     tags: [
       "Architectural Scale Model Company",
       "Best Scale Model Maker",
@@ -505,7 +504,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-03-15",
     readTime: "8 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (20).png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (33).png",
     tags: ["3D Walkthrough", "Real Estate", "Visualization", "Marketing"],
   },
   {
@@ -539,7 +538,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-05-05",
     readTime: "9 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (22).png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (36).png",
     tags: [
       "Drone Photography",
       "Aerial Videography",
@@ -559,7 +558,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-05-08",
     readTime: "12 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (23).png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (35).png",
     tags: [
       "Scale Models",
       "Miniature Model Making",
@@ -579,7 +578,7 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-04-13",
     readTime: "9 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (24).png",
+    thumbnail: "/images/blogs-thumbnail/Untitled Design (34).png",
     tags: [
       "Scale Models",
       "Architectural Models",
