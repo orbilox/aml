@@ -203,7 +203,8 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-09-26",
     readTime: "9 min read",
     author: "Alliance Media Labs Team",
-    thumbnail: "/images/blogs-thumbnail/Untitled Design (6).png",
+    thumbnail:
+      "/images/portfolio/interior-cinematic-walkthrough/hero-homes-ludhiana.jpg",
     tags: [
       "Interior Cinematic Walkthrough",
       "Luxury Interior Video",
