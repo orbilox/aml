@@ -43,7 +43,7 @@ const localBusinessSchema = {
   image: `${BASE}/images/services/3d-walkthrough-videos/4.jpg`,
   priceRange: "₹₹₹",
   currenciesAccepted: "INR",
-  telephone: "+91-9999916744",
+  telephone: "+91-9988931093",
   email: "info@alliancemedialabs.com",
   address: {
     "@type": "PostalAddress",

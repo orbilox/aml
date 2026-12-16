@@ -51,7 +51,7 @@ export function buildCityPageSchemas(fullSlug: string) {
     image: `${BASE}${data.ogImage}`,
     priceRange: "₹₹₹",
     currenciesAccepted: "INR",
-    telephone: "+91-9999916744",
+    telephone: "+91-9988931093",
     email: "info@alliancemedialabs.com",
     address: {
       "@type": "PostalAddress",
