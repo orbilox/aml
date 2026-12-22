@@ -356,7 +356,7 @@ ${formData.message || "No additional details provided"}
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="py-24 bg-gradient-to-br from-black via-gray-900 to-black relative overflow-hidden">
+        <section className="py-14 bg-gradient-to-br from-black via-gray-900 to-black relative overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center"
             style={{
@@ -556,9 +556,9 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Portfolio Section */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Our 3D Rendering, Architectural Visualization & 3D Floor Plan
                 Portfolio
@@ -797,9 +797,9 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Features Section */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Professional 3D Rendering & Architectural Visualization Services
               </h2>
@@ -899,9 +899,9 @@ ${formData.message || "No additional details provided"}
 
 
         {/* Rendering Services Section */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 3D Rendering Services & Architectural Visualization Solutions
               </h2>
@@ -969,7 +969,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Testimonials Section */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
@@ -1015,9 +1015,9 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Types of 3D Rendering Services */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Types of 3D Rendering Services, Architectural Rendering &
                 Visualization Solutions
@@ -1079,9 +1079,9 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Comparison: Photography vs 3D Render */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Why 3D Renders Beat Photography
               </h2>
@@ -1150,7 +1150,7 @@ ${formData.message || "No additional details provided"}
           </div>
         </section>
 
-        <section className="py-24 bg-black text-white">
+        <section className="py-14 bg-black text-white">
           <div className="container mx-auto px-6">
             <div className="max-w-5xl mx-auto text-center">
               <h2 className="text-4xl md:text-5xl font-bold mb-8">
@@ -1185,7 +1185,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Guide Section */}
-        <section className="py-20 bg-gray-50">
+        <section className="py-12 bg-gray-50">
           <div className="container mx-auto px-6 max-w-4xl">
             <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">3D Architectural Rendering Services and Architectural Visualization Services in India</h2>
             <div className="w-20 h-1 bg-yellow-400 mb-8"></div>
@@ -1196,15 +1196,15 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* FAQ Section */}
-        <section className="py-24 bg-white">
+        <section className="py-10 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+            <div className="text-center mb-10">
+              <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
                 Frequently Asked Questions
               </h2>
               <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
             </div>
-            <div className="max-w-3xl mx-auto space-y-4">
+            <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-4 items-start">
               {[
                 {
                   q: "How long does a 3D render take to produce?",
@@ -1249,10 +1249,10 @@ ${formData.message || "No additional details provided"}
               ].map((faq, i) => (
                 <div
                   key={i}
-                  className="bg-gray-50 rounded-2xl p-8 hover:shadow-md transition-shadow"
+                  className="bg-gray-50 rounded-xl p-5 hover:shadow-md transition-shadow"
                 >
-                  <h3 className="text-lg font-bold text-black mb-3">{faq.q}</h3>
-                  <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+                  <h3 className="text-base font-bold text-black mb-2">{faq.q}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{faq.a}</p>
                 </div>
               ))}
             </div>
@@ -1260,7 +1260,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Pricing */}
-        <section className="py-16 bg-gray-50">
+        <section className="py-10 bg-gray-50">
           <div className="container mx-auto px-6">
             <div className="max-w-2xl mx-auto text-center bg-white rounded-2xl p-12 shadow-lg">
               <h2 className="text-3xl font-bold text-black mb-4">
@@ -1283,7 +1283,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Contact Form Section */}
-        <section className="py-24 bg-yellow-400">
+        <section className="py-14 bg-yellow-400">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl mx-auto">
               <div className="text-center mb-12">
@@ -1466,7 +1466,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* CTA Section */}
-        <section className="py-24 bg-black">
+        <section className="py-14 bg-black">
           <div className="container mx-auto px-6 text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
               Bring Your Vision to Life

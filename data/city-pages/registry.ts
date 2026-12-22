@@ -7,6 +7,8 @@ import { config as scaleModelConfig } from "./service-configs/architectural-scal
 import { cities as scaleModelCities } from "./cities/architectural-scale-models.cities";
 import { config as droneConfig } from "./service-configs/drone-shoots";
 import { cities as droneCities } from "./cities/drone-shoots.cities";
+import { config as constructionConfig } from "./service-configs/construction-update-videos";
+import { cities as constructionCities } from "./cities/construction-update-videos.cities";
 
 // Add one line here per service as it's rolled out.
 const SERVICE_CONFIGS: Record<string, CityServiceTemplateConfig> = {
@@ -14,9 +16,10 @@ const SERVICE_CONFIGS: Record<string, CityServiceTemplateConfig> = {
   [vrConfig.serviceSlug]: vrConfig,
   [scaleModelConfig.serviceSlug]: scaleModelConfig,
   [droneConfig.serviceSlug]: droneConfig,
+  [constructionConfig.serviceSlug]: constructionConfig,
 };
 
-const ALL_CITIES: CityServicePageData[] = [...walkthroughCities, ...vrCities, ...scaleModelCities, ...droneCities];
+const ALL_CITIES: CityServicePageData[] = [...walkthroughCities, ...vrCities, ...scaleModelCities, ...droneCities, ...constructionCities];
 
 export function getCityPageData(fullSlug: string): CityServicePageData | undefined {
   return ALL_CITIES.find((c) => c.fullSlug === fullSlug);

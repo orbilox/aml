@@ -610,9 +610,9 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Portfolio Section */}
-      <section id="portfolio" className="py-24 bg-gray-50">
+      <section id="portfolio" className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
               Location Video Portfolio
             </h2>
@@ -671,9 +671,9 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Production Capabilities Section */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
               Real Estate Video Production Capabilities
             </h2>
@@ -701,9 +701,9 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Video Types Section */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
               6 Types of Location &amp; Real Estate Videos We Produce
             </h2>
@@ -736,7 +736,7 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -770,9 +770,9 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Process */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
               Our 4-Step Process
             </h2>
@@ -797,9 +797,9 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Why Choose / Included Section */}
-      <section className="py-24 bg-black">
+      <section className="py-14 bg-black">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
               Why Choose Our Real Estate Video Company
             </h2>
@@ -859,9 +859,9 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Use Cases Section */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl font-bold text-black mb-4">
               Who Uses Our Location Videos
             </h2>
@@ -887,7 +887,7 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Company Info Section */}
-      <section className="py-20 bg-black text-white">
+      <section className="py-12 bg-black text-white">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -917,22 +917,22 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* FAQ */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-10 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
               Frequently Asked Questions
             </h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
           </div>
-          <div className="max-w-3xl mx-auto space-y-4">
+          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-4 items-start">
             {faqs.map((faq, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-2xl p-8 hover:shadow-md transition-shadow"
+                className="bg-white rounded-xl p-5 hover:shadow-md transition-shadow"
               >
-                <h3 className="text-lg font-bold text-black mb-3">{faq.q}</h3>
-                <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+                <h3 className="text-base font-bold text-black mb-2">{faq.q}</h3>
+                <p className="text-sm text-gray-600 leading-relaxed">{faq.a}</p>
               </div>
             ))}
           </div>
@@ -940,7 +940,7 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Pricing */}
-      <section className="py-16 bg-white">
+      <section className="py-10 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-2xl mx-auto text-center bg-gray-50 rounded-2xl p-12 shadow-lg">
             <h2 className="text-3xl font-bold text-black mb-4">
@@ -963,7 +963,7 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Related Services & Blogs */}
-      <section className="py-16 bg-white">
+      <section className="py-10 bg-white">
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
@@ -1063,7 +1063,7 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Contact Form Section */}
-      <section id="contact" className="py-24 bg-yellow-400">
+      <section id="contact" className="py-14 bg-yellow-400">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
@@ -1256,7 +1256,7 @@ export default function RouteVideosFlatClient() {
       </section>
 
       {/* Final CTA */}
-      <section className="py-24 bg-black">
+      <section className="py-14 bg-black">
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Ready to Tell Your Location Story?

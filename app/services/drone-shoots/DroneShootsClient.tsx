@@ -465,9 +465,9 @@ export default function DroneShootsClient() {
         </section>
 
         {/* Portfolio */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Aerial Photography Portfolio
               </h2>
@@ -526,9 +526,9 @@ export default function DroneShootsClient() {
         </section>
 
         {/* Features */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Location AV
               </h2>
@@ -590,9 +590,9 @@ export default function DroneShootsClient() {
         </section>
 
         {/* Aerial Video Services */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Real Estate Videography Services
               </h2>
@@ -671,7 +671,7 @@ export default function DroneShootsClient() {
           </div>
         </section>
         {/* Testimonials Section */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
@@ -717,7 +717,7 @@ export default function DroneShootsClient() {
         </section>
 
         {/* DGCA Credentials */}
-        <section className="py-16 bg-black">
+        <section className="py-10 bg-black">
           <div className="container mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-white mb-4">
@@ -761,9 +761,9 @@ export default function DroneShootsClient() {
         </section>
 
         {/* Process */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl font-bold text-black mb-4">
                 Our Real Estate Videography Process
               </h2>
@@ -809,15 +809,15 @@ export default function DroneShootsClient() {
         </section>
 
         {/* FAQ Section */}
-        <section className="py-24 bg-white">
+        <section className="py-10 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+            <div className="text-center mb-10">
+              <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
                 Frequently Asked Questions
               </h2>
               <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
             </div>
-            <div className="max-w-3xl mx-auto space-y-4">
+            <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-4 items-start">
               {[
                 {
                   q: "Are your drone operators DGCA certified?",
@@ -850,10 +850,10 @@ export default function DroneShootsClient() {
               ].map((faq, i) => (
                 <div
                   key={i}
-                  className="bg-gray-50 rounded-2xl p-8 hover:shadow-md transition-shadow"
+                  className="bg-gray-50 rounded-xl p-5 hover:shadow-md transition-shadow"
                 >
-                  <h3 className="text-lg font-bold text-black mb-3">{faq.q}</h3>
-                  <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+                  <h3 className="text-base font-bold text-black mb-2">{faq.q}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{faq.a}</p>
                 </div>
               ))}
             </div>
@@ -861,7 +861,7 @@ export default function DroneShootsClient() {
         </section>
 
         {/* City Coverage */}
-        <section className="py-16 bg-black">
+        <section className="py-10 bg-black">
           <div className="container mx-auto px-6 text-center">
             <h2 className="text-3xl font-bold text-white mb-4">
               Pan-India Drone Shoot Coverage
@@ -896,7 +896,7 @@ export default function DroneShootsClient() {
         </section>
 
         {/* Pricing */}
-        <section className="py-16 bg-gray-50">
+        <section className="py-10 bg-gray-50">
           <div className="container mx-auto px-6">
             <div className="max-w-2xl mx-auto text-center bg-white rounded-2xl p-12 shadow-lg">
               <h2 className="text-3xl font-bold text-black mb-4">
@@ -919,7 +919,7 @@ export default function DroneShootsClient() {
         </section>
 
         {/* Form */}
-        <section className="py-24 bg-yellow-400">
+        <section className="py-14 bg-yellow-400">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl mx-auto">
               <div className="text-center mb-12">
@@ -1096,7 +1096,7 @@ export default function DroneShootsClient() {
         </section>
 
         {/* CTA */}
-        <section className="py-24 bg-black">
+        <section className="py-14 bg-black">
           <div className="container mx-auto px-6 text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
               Elevate Your Real Estate Video Marketing
@@ -1123,7 +1123,7 @@ export default function DroneShootsClient() {
           </div>
         </section>
         {/* ── CITIES ── */}
-        <section className="py-16 bg-white border-t border-gray-100">
+        <section className="py-10 bg-white border-t border-gray-100">
           <div className="container mx-auto px-6">
             <h3 className="text-xl font-bold text-black mb-4">
               Drone Shoots &amp; Location AV — By City

@@ -487,7 +487,7 @@ export default function ScaleModelMakerIndiaClient() {
       <Header />
       <main>
         {/* ── HERO ── */}
-        <section className="py-24 bg-gradient-to-br from-black via-gray-900 to-black relative overflow-hidden">
+        <section className="py-14 bg-gradient-to-br from-black via-gray-900 to-black relative overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center"
             style={{
@@ -721,9 +721,9 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── PORTFOLIO ── */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Scale Model Portfolio — Delivered Across India
               </h2>
@@ -884,9 +884,9 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── WHY WE'RE INDIA'S BEST SCALE MODEL MAKER ── */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 What Makes Us India&apos;s Leading Architectural Model Maker
               </h2>
@@ -948,9 +948,9 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── MODEL TYPES ── */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Types of Architectural Models We Make
               </h2>
@@ -1018,9 +1018,9 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── PROCESS ── */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Our Scale Model Making Process
               </h2>
@@ -1089,7 +1089,7 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── TESTIMONIALS ── */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
@@ -1125,7 +1125,7 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── CITIES WE SERVE ── */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold text-black mb-4">
@@ -1161,9 +1161,9 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── MATERIALS ── */}
-        <section className="py-24 bg-black">
+        <section className="py-14 bg-black">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl font-bold text-white mb-4">
                 Premium Materials — Built to Last
               </h2>
@@ -1227,7 +1227,7 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* Guide Section */}
-        <section className="py-20 bg-gray-50">
+        <section className="py-12 bg-gray-50">
           <div className="container mx-auto px-6 max-w-4xl">
             <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">Scale Model Making Company in India for Real Estate</h2>
             <div className="w-20 h-1 bg-yellow-400 mb-8"></div>
@@ -1241,15 +1241,15 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── FAQ ── */}
-        <section className="py-24 bg-white">
+        <section className="py-10 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+            <div className="text-center mb-10">
+              <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
                 Frequently Asked Questions
               </h2>
               <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
             </div>
-            <div className="max-w-3xl mx-auto space-y-4">
+            <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-4 items-start">
               {[
                 {
                   q: "What makes Alliance Media Labs the best scale model maker in India?",
@@ -1278,10 +1278,10 @@ export default function ScaleModelMakerIndiaClient() {
               ].map((faq, i) => (
                 <div
                   key={i}
-                  className="bg-gray-50 rounded-2xl p-8 hover:shadow-md transition-shadow"
+                  className="bg-gray-50 rounded-xl p-5 hover:shadow-md transition-shadow"
                 >
-                  <h3 className="text-lg font-bold text-black mb-3">{faq.q}</h3>
-                  <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+                  <h3 className="text-base font-bold text-black mb-2">{faq.q}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{faq.a}</p>
                 </div>
               ))}
             </div>
@@ -1289,7 +1289,7 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── CITIES ── */}
-        <section className="py-16 bg-white border-t border-gray-100">
+        <section className="py-10 bg-white border-t border-gray-100">
           <div className="container mx-auto px-6">
             <h3 className="text-xl font-bold text-black mb-4">
               Architectural Scale Models — By City
@@ -1316,7 +1316,7 @@ export default function ScaleModelMakerIndiaClient() {
         </section>
 
         {/* ── CONTACT FORM ── */}
-        <section id="quote-form" className="py-24 bg-yellow-400">
+        <section id="quote-form" className="py-14 bg-yellow-400">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl mx-auto">
               <div className="text-center mb-12">

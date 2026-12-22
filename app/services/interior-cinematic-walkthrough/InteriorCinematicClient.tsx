@@ -156,9 +156,9 @@ export default function InteriorCinematicClient() {
       </section>
 
       {/* Portfolio Section */}
-      <section id="portfolio" className="py-20 bg-gray-50">
+      <section id="portfolio" className="py-12 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl font-bold text-black mb-6">
               Interior Walkthrough Portfolio
             </h2>
@@ -200,9 +200,9 @@ export default function InteriorCinematicClient() {
       </section>
 
       {/* Features Section */}
-      <section className="py-20 bg-white">
+      <section className="py-12 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl font-bold text-black mb-6">
               Cinematic Walkthrough Features
             </h2>
@@ -235,7 +235,7 @@ export default function InteriorCinematicClient() {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -270,9 +270,9 @@ export default function InteriorCinematicClient() {
 
 
       {/* Process Section */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
               Our Production Process
             </h2>
@@ -323,7 +323,7 @@ export default function InteriorCinematicClient() {
       </section>
 
       {/* Technical Specs */}
-      <section className="py-16 bg-black">
+      <section className="py-10 bg-black">
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-white mb-4">
@@ -372,7 +372,7 @@ export default function InteriorCinematicClient() {
       </section>
 
       {/* Guide Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">What Makes a Good Interior Cinematic Walkthrough</h2>
           <div className="w-20 h-1 bg-yellow-400 mb-8"></div>
@@ -388,15 +388,15 @@ export default function InteriorCinematicClient() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-24 bg-white">
+      <section className="py-10 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
               Frequently Asked Questions
             </h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
           </div>
-          <div className="max-w-3xl mx-auto space-y-4">
+          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-4 items-start">
             {[
               {
                 q: "What is the difference between a 3D walkthrough and an interior cinematic walkthrough?",
@@ -425,10 +425,10 @@ export default function InteriorCinematicClient() {
             ].map((faq, i) => (
               <div
                 key={i}
-                className="bg-gray-50 rounded-2xl p-8 hover:shadow-md transition-shadow"
+                className="bg-gray-50 rounded-xl p-5 hover:shadow-md transition-shadow"
               >
-                <h3 className="text-lg font-bold text-black mb-3">{faq.q}</h3>
-                <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+                <h3 className="text-base font-bold text-black mb-2">{faq.q}</h3>
+                <p className="text-sm text-gray-600 leading-relaxed">{faq.a}</p>
               </div>
             ))}
           </div>
@@ -436,7 +436,7 @@ export default function InteriorCinematicClient() {
       </section>
 
       {/* Pricing */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-10 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="max-w-2xl mx-auto text-center bg-white rounded-2xl p-12 shadow-lg">
             <h2 className="text-3xl font-bold text-black mb-4">
@@ -459,7 +459,7 @@ export default function InteriorCinematicClient() {
       </section>
 
       {/* Related Services */}
-      <section className="py-24 bg-black">
+      <section className="py-14 bg-black">
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-white mb-4">
@@ -508,7 +508,7 @@ export default function InteriorCinematicClient() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-black">
+      <section className="py-12 bg-black">
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-4xl font-bold text-white mb-6">
             Ready to Showcase Your Interiors?

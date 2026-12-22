@@ -1,12 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { submitLead } from "@/lib/leads";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { COUNTRY_CODES, DEFAULT_COUNTRY_CODE } from "@/lib/countryCodes";
+import { LOCAL_SECTIONS, type CityLayout } from "@/data/city-pages/local-sections";
 import {
   getCityPageData,
   getServiceConfig,
@@ -37,6 +38,15 @@ function validateField(name: ValidatedField, value: string): string | undefined 
       return undefined;
   }
 }
+
+type SectionKey = "local" | "portfolio" | "services" | "process" | "why";
+
+const SECTION_ORDER: Record<CityLayout, SectionKey[]> = {
+  portfolio: ["portfolio", "local", "services", "process", "why"],
+  local: ["local", "services", "portfolio", "process", "why"],
+  services: ["services", "local", "process", "portfolio", "why"],
+  proof: ["services", "portfolio", "local", "why", "process"],
+};
 
 export default function CityServiceTemplate({ fullSlug }: { fullSlug: string }) {
   const data = getCityPageData(fullSlug);
@@ -136,6 +146,173 @@ export default function CityServiceTemplate({ fullSlug }: { fullSlug: string }) 
     } finally {
       setIsSubmitting(false);
     }
+  };
+
+  const local = LOCAL_SECTIONS[fullSlug];
+  // Pages that use the timeline process also stack the local points, so the two styles travel together.
+  const timeline = local?.layout === "services" || local?.layout === "proof";
+  const twoColumnLocal = local?.layout === "local" || local?.layout === "proof";
+  const sectionOrder = SECTION_ORDER[local?.layout ?? "portfolio"];
+
+  const sections: Record<SectionKey, React.ReactNode> = {
+    local: local && (
+      <section className="py-14 bg-black">
+        <div className="container mx-auto px-6">
+          <div className="max-w-3xl mx-auto text-center mb-14">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-5">{local.title}</h2>
+            <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
+            <p className="text-lg text-gray-300 leading-relaxed">{local.intro}</p>
+          </div>
+          <div className={twoColumnLocal ? "max-w-4xl mx-auto space-y-6" : "grid md:grid-cols-3 gap-8"}>
+            {local.points.map((point) => (
+              <div key={point.title} className="bg-gray-900 border border-gray-800 rounded-xl p-8">
+                <h3 className="text-xl font-bold text-yellow-400 mb-3">{point.title}</h3>
+                <p className="text-gray-300 leading-relaxed">{point.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    ),
+    portfolio: (
+        <section id="portfolio" className="py-14 bg-gray-50">
+          <div className="container mx-auto px-6">
+            <div className="text-center mb-10">
+              <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
+                Our {config.serviceLabel} Portfolio
+              </h2>
+              <div className="w-20 h-1 bg-yellow-400 mx-auto mb-8"></div>
+              <p className="text-lg text-black/80 max-w-3xl mx-auto">{data.portfolioIntro}</p>
+            </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {data.portfolio.map((project) => (
+                <div key={project.title} className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
+                  <div className="relative overflow-hidden">
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="w-full h-64 object-cover hover:scale-105 transition-transform duration-300"
+                    />
+                    <div className="absolute top-4 right-4 bg-yellow-400 text-black px-3 py-1 rounded-full text-sm font-semibold">
+                      {project.type}
+                    </div>
+                    <div className="absolute bottom-4 left-4 bg-black/80 text-white px-3 py-1 rounded-full text-sm">
+                      <i className="ri-map-pin-line mr-1"></i>
+                      {project.location}
+                    </div>
+                  </div>
+                  <div className="p-6">
+                    <h3 className="text-xl font-bold text-black mb-2">{project.title}</h3>
+                    <p className="text-black/70">{project.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+    ),
+    services: (
+        <section className="py-14 bg-white">
+          <div className="container mx-auto px-6">
+            <div className="max-w-4xl mx-auto text-center mb-16">
+              <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
+                {config.serviceLabel} in {cityName}
+              </h2>
+              <div className="w-20 h-1 bg-yellow-400 mx-auto mb-8"></div>
+              <p className="text-lg text-black/80 leading-relaxed">{data.introParagraph}</p>
+            </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {services.map((service, index) => (
+                <div key={index} className="text-center p-8 bg-white border border-gray-200 rounded-xl hover:shadow-lg transition-all duration-300">
+                  <div className="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i className={`${service.icon} text-2xl text-black`}></i>
+                  </div>
+                  <h3 className="text-xl font-bold text-black mb-4">{service.title}</h3>
+                  <p className="text-black/70">{service.description}</p>
+                </div>
+              ))}
+            </div>
+            <div className="mt-12 text-center">
+              <p className="text-black/60 text-sm">
+                Serving {cityName} and surrounding areas including{" "}
+                {data.areasServed.join(", ")}.
+              </p>
+            </div>
+          </div>
+        </section>
+    ),
+    process: timeline ? (
+      <section className="py-14 bg-gray-50">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-10">
+            <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+              How Your {cityName} Project Moves
+            </h2>
+            <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
+          </div>
+          <ol className="max-w-3xl mx-auto border-l-2 border-yellow-400 space-y-10">
+            {config.processSteps.map((step) => (
+              <li key={step.n} className="relative pl-10">
+                <span className="absolute -left-[21px] top-0 w-10 h-10 bg-yellow-400 rounded-full flex items-center justify-center font-bold text-black">
+                  {step.n}
+                </span>
+                <h3 className="text-xl font-bold text-black mb-2">{step.t}</h3>
+                <p className="text-gray-600">{step.d}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    ) : (
+        <section className="py-14 bg-gray-50">
+          <div className="container mx-auto px-6">
+            <div className="text-center mb-10">
+              <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+                Our {config.serviceLabel} Production Process
+              </h2>
+              <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
+            </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {config.processSteps.map((step) => (
+                <div key={step.n} className="text-center">
+                  <div className="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <span className="text-2xl font-bold text-black">{step.n}</span>
+                  </div>
+                  <h3 className="text-xl font-bold text-black mb-4">{step.t}</h3>
+                  <p className="text-gray-600">{step.d}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+    ),
+    why: (
+        <section className="py-14 bg-white">
+          <div className="container mx-auto px-6">
+            <div className="text-center mb-10">
+              <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+                Why Choose Our {config.serviceLabel} Services
+              </h2>
+              <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                We create immersive, photorealistic visuals that help real estate developers, architects,
+                and marketers showcase projects with clarity, impact, and cinematic storytelling.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+              {whyUsItems.map((item, i) => (
+                <div key={i} className="flex items-start gap-4">
+                  <span className="text-yellow-400 text-3xl font-bold">•</span>
+                  <div>
+                    <h3 className="text-lg font-semibold text-black mb-2">{item.title}</h3>
+                    <p className="text-gray-700 text-base">{item.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+    ),
   };
 
   return (
@@ -311,128 +488,15 @@ export default function CityServiceTemplate({ fullSlug }: { fullSlug: string }) 
         </div>
       </section>
 
-      {/* Portfolio */}
-      <section id="portfolio" className="py-24 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
-              Our {config.serviceLabel} Portfolio
-            </h2>
-            <div className="w-20 h-1 bg-yellow-400 mx-auto mb-8"></div>
-            <p className="text-lg text-black/80 max-w-3xl mx-auto">{data.portfolioIntro}</p>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {data.portfolio.map((project) => (
-              <div key={project.title} className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
-                <div className="relative overflow-hidden">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="w-full h-64 object-cover hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute top-4 right-4 bg-yellow-400 text-black px-3 py-1 rounded-full text-sm font-semibold">
-                    {project.type}
-                  </div>
-                  <div className="absolute bottom-4 left-4 bg-black/80 text-white px-3 py-1 rounded-full text-sm">
-                    <i className="ri-map-pin-line mr-1"></i>
-                    {project.location}
-                  </div>
-                </div>
-                <div className="p-6">
-                  <h3 className="text-xl font-bold text-black mb-2">{project.title}</h3>
-                  <p className="text-black/70">{project.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Services Overview */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
-              {config.serviceLabel} in {cityName}
-            </h2>
-            <div className="w-20 h-1 bg-yellow-400 mx-auto mb-8"></div>
-            <p className="text-lg text-black/80 leading-relaxed">{data.introParagraph}</p>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {services.map((service, index) => (
-              <div key={index} className="text-center p-8 bg-white border border-gray-200 rounded-xl hover:shadow-lg transition-all duration-300">
-                <div className="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <i className={`${service.icon} text-2xl text-black`}></i>
-                </div>
-                <h3 className="text-xl font-bold text-black mb-4">{service.title}</h3>
-                <p className="text-black/70">{service.description}</p>
-              </div>
-            ))}
-          </div>
-          <div className="mt-12 text-center">
-            <p className="text-black/60 text-sm">
-              Serving {cityName} and surrounding areas including{" "}
-              {data.areasServed.join(", ")}.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Process Section */}
-      <section className="py-24 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
-              Our {config.serviceLabel} Production Process
-            </h2>
-            <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {config.processSteps.map((step) => (
-              <div key={step.n} className="text-center">
-                <div className="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <span className="text-2xl font-bold text-black">{step.n}</span>
-                </div>
-                <h3 className="text-xl font-bold text-black mb-4">{step.t}</h3>
-                <p className="text-gray-600">{step.d}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Why Choose Us */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
-              Why Choose Our {config.serviceLabel} Services
-            </h2>
-            <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              We create immersive, photorealistic visuals that help real estate developers, architects,
-              and marketers showcase projects with clarity, impact, and cinematic storytelling.
-            </p>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-            {whyUsItems.map((item, i) => (
-              <div key={i} className="flex items-start gap-4">
-                <span className="text-yellow-400 text-3xl font-bold">•</span>
-                <div>
-                  <h3 className="text-lg font-semibold text-black mb-2">{item.title}</h3>
-                  <p className="text-gray-700 text-base">{item.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {sectionOrder.map((key) => (
+        <Fragment key={key}>{sections[key]}</Fragment>
+      ))}
 
       {/* Contact Form */}
-      <section id="quote" className="py-24 bg-white">
+      <section id="quote" className="py-14 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
                 Get Your {cityName} Project Quote
               </h2>
@@ -559,22 +623,22 @@ export default function CityServiceTemplate({ fullSlug }: { fullSlug: string }) 
       </section>
 
       {/* FAQ Section */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-10 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
               Frequently Asked Questions
             </h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
-            <p className="text-gray-600 max-w-2xl mx-auto text-lg">
+            <p className="text-gray-600 max-w-2xl mx-auto text-base">
               Common questions about our {config.serviceLabel.toLowerCase()} production services in {cityName}.
             </p>
           </div>
-          <div className="max-w-3xl mx-auto space-y-6">
+          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-4 items-start">
             {faqItems.map((item, i) => (
-              <details key={i} className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
-                <summary className="cursor-pointer text-xl font-semibold text-black">{item.q}</summary>
-                <p className="text-gray-600 mt-3">{item.a}</p>
+              <details key={i} className="bg-white p-4 rounded-xl shadow-sm border border-gray-200">
+                <summary className="cursor-pointer text-base font-semibold text-black">{item.q}</summary>
+                <p className="text-sm text-gray-600 mt-2">{item.a}</p>
               </details>
             ))}
           </div>
@@ -582,7 +646,7 @@ export default function CityServiceTemplate({ fullSlug }: { fullSlug: string }) 
       </section>
 
       {/* Other Cities */}
-      <section className="py-16 bg-white border-t border-gray-100">
+      <section className="py-10 bg-white border-t border-gray-100">
         <div className="container mx-auto px-6">
           <div>
             <h3 className="text-xl font-bold text-black mb-4">{config.serviceLabel} — Other Cities</h3>

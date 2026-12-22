@@ -303,7 +303,7 @@ export default function RendersMumbaiClient() {
       </section>
 
       {/* Services Overview */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
@@ -334,10 +334,10 @@ export default function RendersMumbaiClient() {
       </section>
 
       {/* Contact Form */}
-      <section id="quote" className="py-24 bg-gray-50">
+      <section id="quote" className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
                 Get Your Mumbai 3D Render Quote
               </h2>
@@ -494,7 +494,7 @@ export default function RendersMumbaiClient() {
       </section>
 
       {/* Related Services & Cities */}
-      <section className="py-16 bg-white border-t border-gray-100">
+      <section className="py-10 bg-white border-t border-gray-100">
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-10">
             <div>

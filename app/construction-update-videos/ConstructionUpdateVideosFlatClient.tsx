@@ -626,9 +626,9 @@ export default function ConstructionUpdateVideosFlatClient() {
         </div>
       </section>
       {/* Portfolio Section */}
-      <section id="portfolio" className="py-24 bg-gray-50">
+      <section id="portfolio" className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
               Construction Update Videos &amp; Construction Time Lapse Portfolio
             </h2>
@@ -684,7 +684,7 @@ export default function ConstructionUpdateVideosFlatClient() {
       </section>
 
       {/* Leading Construction Time Lapse Company */}
-      <section className="py-24 bg-black text-white">
+      <section className="py-14 bg-black text-white">
         <div className="container mx-auto px-6">
           <div className="max-w-5xl mx-auto text-center">
             <h2 className="text-4xl md:text-5xl font-bold mb-8">
@@ -712,7 +712,7 @@ export default function ConstructionUpdateVideosFlatClient() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
@@ -752,7 +752,7 @@ export default function ConstructionUpdateVideosFlatClient() {
       </section>
 
       {/* RERA Compliance Highlight */}
-      <section className="py-16 bg-yellow-400">
+      <section className="py-10 bg-yellow-400">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8">
             <div className="w-20 h-20 bg-black rounded-full flex items-center justify-center flex-shrink-0">
@@ -775,9 +775,9 @@ export default function ConstructionUpdateVideosFlatClient() {
       </section>
 
       {/* Process Section */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
               How It Works
             </h2>
@@ -802,22 +802,22 @@ export default function ConstructionUpdateVideosFlatClient() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-24 bg-white">
+      <section className="py-10 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
               Frequently Asked Questions
             </h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
           </div>
-          <div className="max-w-3xl mx-auto space-y-4">
+          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-4 items-start">
             {faqs.map((faq, i) => (
               <div
                 key={i}
-                className="bg-gray-50 rounded-2xl p-8 hover:shadow-md transition-shadow"
+                className="bg-gray-50 rounded-xl p-5 hover:shadow-md transition-shadow"
               >
-                <h3 className="text-lg font-bold text-black mb-3">{faq.q}</h3>
-                <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+                <h3 className="text-base font-bold text-black mb-2">{faq.q}</h3>
+                <p className="text-sm text-gray-600 leading-relaxed">{faq.a}</p>
               </div>
             ))}
           </div>
@@ -825,9 +825,9 @@ export default function ConstructionUpdateVideosFlatClient() {
       </section>
 
       {/* Features Section */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
               Construction Videos &amp; Construction Time Lapse Documentation
             </h2>
@@ -856,7 +856,7 @@ export default function ConstructionUpdateVideosFlatClient() {
       </section>
 
       {/* Related Services & Blogs */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-10 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
@@ -955,8 +955,22 @@ export default function ConstructionUpdateVideosFlatClient() {
         </div>
       </section>
 
+      {/* Cities */}
+      <section className="py-10 bg-white border-t border-gray-100">
+        <div className="container mx-auto px-6">
+          <h3 className="text-xl font-bold text-black mb-4">Construction Update Videos — By City</h3>
+          <ul className="space-y-2">
+            <li><Link href="/city-services/construction-update-videos-mumbai" className="text-gray-600 hover:text-yellow-500 transition-colors">Construction Update Videos Mumbai</Link></li>
+            <li><Link href="/city-services/construction-update-videos-delhi-ncr" className="text-gray-600 hover:text-yellow-500 transition-colors">Construction Update Videos Delhi NCR</Link></li>
+            <li><Link href="/city-services/construction-update-videos-bengaluru" className="text-gray-600 hover:text-yellow-500 transition-colors">Construction Update Videos Bengaluru</Link></li>
+            <li><Link href="/city-services/construction-update-videos-navi-mumbai" className="text-gray-600 hover:text-yellow-500 transition-colors">Construction Update Videos Navi Mumbai</Link></li>
+            <li><Link href="/city-services/construction-update-videos-pune" className="text-gray-600 hover:text-yellow-500 transition-colors">Construction Update Videos Pune</Link></li>
+          </ul>
+        </div>
+      </section>
+
       {/* Contact Form Section */}
-      <section id="contact" className="py-24 bg-yellow-400">
+      <section id="contact" className="py-14 bg-yellow-400">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">

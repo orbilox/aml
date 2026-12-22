@@ -528,9 +528,9 @@ export default function GraphicsBrandingFlatClient() {
       </section>
 
       {/* Portfolio Section */}
-      <section id="portfolio" className="py-24 bg-gray-50">
+      <section id="portfolio" className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">Branding &amp; Design Portfolio</h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
             <p className="text-xl text-gray-700 max-w-3xl mx-auto">
@@ -564,9 +564,9 @@ export default function GraphicsBrandingFlatClient() {
       </section>
 
       {/* What We Deliver */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">What We Deliver</h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
             <p className="text-xl text-gray-600">
@@ -588,9 +588,9 @@ export default function GraphicsBrandingFlatClient() {
       </section>
 
       {/* Complete Branding Solutions */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">Complete Branding Solutions</h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
             <p className="text-xl text-gray-700 max-w-3xl mx-auto">
@@ -613,9 +613,9 @@ export default function GraphicsBrandingFlatClient() {
 
 
       {/* Design Process Section */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">Our Real Estate Graphics Design Process</h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
           </div>
@@ -634,9 +634,9 @@ export default function GraphicsBrandingFlatClient() {
       </section>
 
       {/* Design Categories Section */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">Design Categories</h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
           </div>
@@ -663,9 +663,9 @@ export default function GraphicsBrandingFlatClient() {
       </section>
 
       {/* Why Choose */}
-      <section className="py-24 bg-black">
+      <section className="py-14 bg-black">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl font-bold text-white mb-4">Real Estate Design Experts — Not a Generic Agency</h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
           </div>
@@ -686,17 +686,17 @@ export default function GraphicsBrandingFlatClient() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-24 bg-white">
+      <section className="py-10 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">Frequently Asked Questions</h2>
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">Frequently Asked Questions</h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
           </div>
-          <div className="max-w-3xl mx-auto space-y-4">
+          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-4 items-start">
             {faqs.map((faq, i) => (
-              <div key={i} className="bg-gray-50 rounded-2xl p-8 hover:shadow-md transition-shadow">
-                <h3 className="text-lg font-bold text-black mb-3">{faq.q}</h3>
-                <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+              <div key={i} className="bg-gray-50 rounded-xl p-5 hover:shadow-md transition-shadow">
+                <h3 className="text-base font-bold text-black mb-2">{faq.q}</h3>
+                <p className="text-sm text-gray-600 leading-relaxed">{faq.a}</p>
               </div>
             ))}
           </div>
@@ -704,7 +704,7 @@ export default function GraphicsBrandingFlatClient() {
       </section>
 
       {/* Related Services & Blogs */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-10 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
@@ -758,7 +758,7 @@ export default function GraphicsBrandingFlatClient() {
       </section>
 
       {/* Contact Form Section */}
-      <section id="contact" className="py-24 bg-yellow-400">
+      <section id="contact" className="py-14 bg-yellow-400">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">

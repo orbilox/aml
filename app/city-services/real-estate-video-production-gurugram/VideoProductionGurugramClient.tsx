@@ -342,9 +342,9 @@ export default function VideoProductionGurugramClient() {
       </section>
 
       {/* Local Portfolio */}
-      <section id="portfolio" className="py-24 bg-gray-50">
+      <section id="portfolio" className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
               Our Gurugram Real Estate Video Portfolio
             </h2>
@@ -381,7 +381,7 @@ export default function VideoProductionGurugramClient() {
       </section>
 
       {/* Services Overview */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
@@ -409,9 +409,9 @@ export default function VideoProductionGurugramClient() {
 
 
       {/* Why Choose Us */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-6">
               Why Choose Us for Gurugram Real Estate Videos?
             </h2>
@@ -432,7 +432,7 @@ export default function VideoProductionGurugramClient() {
       </section>
 
       {/* Location Benefits */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
@@ -470,9 +470,9 @@ export default function VideoProductionGurugramClient() {
       </section>
 
       {/* Process Section */}
-      <section className="py-24 bg-white">
+      <section className="py-14 bg-white">
         <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10">
             <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
               Our Video Production Process
             </h2>
@@ -496,7 +496,7 @@ export default function VideoProductionGurugramClient() {
       </section>
 
       {/* Contact Form */}
-      <section id="quote" className="py-24 bg-yellow-400">
+      <section id="quote" className="py-14 bg-yellow-400">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
@@ -662,7 +662,7 @@ export default function VideoProductionGurugramClient() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-black">
+      <section className="py-14 bg-black">
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Ready to Showcase Your Gurugram Project?
@@ -688,7 +688,7 @@ export default function VideoProductionGurugramClient() {
       </section>
 
       {/* Related Services & Cities */}
-      <section className="py-16 bg-white border-t border-gray-100">
+      <section className="py-10 bg-white border-t border-gray-100">
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-10">
             <div>

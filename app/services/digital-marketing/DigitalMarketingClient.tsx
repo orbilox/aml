@@ -144,7 +144,7 @@ ${formData.message || "No additional details provided"}
       <Header />
       <main className="pt-20">
         {/* Hero Section */}
-        <section className="py-24 bg-gradient-to-br from-black via-gray-900 to-black relative overflow-hidden">
+        <section className="py-14 bg-gradient-to-br from-black via-gray-900 to-black relative overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center"
             style={{
@@ -183,9 +183,9 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Portfolio Section */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Digital Marketing Portfolio
               </h2>
@@ -336,9 +336,9 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Services Section */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Complete Digital Marketing Solutions
               </h2>
@@ -433,9 +433,9 @@ ${formData.message || "No additional details provided"}
 
 
         {/* Strategy Section */}
-        <section className="py-24 bg-gray-50">
+        <section className="py-14 bg-gray-50">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Our Marketing Approach
               </h2>
@@ -518,9 +518,9 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Campaign Types Section */}
-        <section className="py-24 bg-white">
+        <section className="py-14 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">
                 Campaign Types
               </h2>
@@ -640,9 +640,9 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Results & Metrics */}
-        <section className="py-24 bg-black">
+        <section className="py-14 bg-black">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
+            <div className="text-center mb-10">
               <h2 className="text-4xl font-bold text-white mb-4">Performance Benchmarks We Target</h2>
               <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
               <p className="text-gray-400 max-w-2xl mx-auto">Real estate digital marketing is performance-driven. Here are the benchmarks we consistently achieve for our developer clients.</p>
@@ -665,7 +665,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Platforms */}
-        <section className="py-16 bg-gray-50">
+        <section className="py-10 bg-gray-50">
           <div className="container mx-auto px-6 text-center">
             <h2 className="text-2xl font-bold text-black mb-4">Platforms We Run Campaigns On</h2>
             <div className="w-20 h-1 bg-yellow-400 mx-auto mb-10"></div>
@@ -688,7 +688,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Guide Section */}
-        <section className="py-20 bg-gray-50">
+        <section className="py-12 bg-gray-50">
           <div className="container mx-auto px-6 max-w-4xl">
             <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">How Real Estate Digital Marketing Works for Builders in India</h2>
             <div className="w-20 h-1 bg-yellow-400 mb-8"></div>
@@ -704,13 +704,13 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* FAQ Section */}
-        <section className="py-24 bg-white">
+        <section className="py-10 bg-white">
           <div className="container mx-auto px-6">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-bold text-black mb-4">Frequently Asked Questions</h2>
+            <div className="text-center mb-10">
+              <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">Frequently Asked Questions</h2>
               <div className="w-20 h-1 bg-yellow-400 mx-auto mb-6"></div>
             </div>
-            <div className="max-w-3xl mx-auto space-y-4">
+            <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-4 items-start">
               {[
                 { q: "Is Meta or Google better for real estate leads?", a: "Both serve different purposes. Meta (Facebook/Instagram) is best for awareness and remarketing — reaching buyers at an early research stage. Google Search captures high-intent buyers actively searching for projects. We recommend running both for best results." },
                 { q: "What CPL (cost per lead) should I expect for real estate?", a: "For metro luxury projects, CPL typically ranges from ₹800–₹2,000. Affordable housing can achieve ₹400–₹800 CPL. Actual CPL depends on location, project pricing, and campaign maturity. We share realistic benchmarks before starting." },
@@ -719,9 +719,9 @@ ${formData.message || "No additional details provided"}
                 { q: "Do you manage the creative production as well?", a: "Yes. Our team handles everything — ad copy, creatives, video ads, landing pages, and campaign management. You don't need a separate creative agency." },
                 { q: "How much does real estate digital marketing cost?", a: "Our management fees are separate from your ad spend budget. Pricing depends on the number of platforms, campaigns, and creatives required. Contact our experts for a custom proposal." },
               ].map((faq, i) => (
-                <div key={i} className="bg-gray-50 rounded-2xl p-8 hover:shadow-md transition-shadow">
-                  <h3 className="text-lg font-bold text-black mb-3">{faq.q}</h3>
-                  <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+                <div key={i} className="bg-gray-50 rounded-xl p-5 hover:shadow-md transition-shadow">
+                  <h3 className="text-base font-bold text-black mb-2">{faq.q}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{faq.a}</p>
                 </div>
               ))}
             </div>
@@ -729,7 +729,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Pricing */}
-        <section className="py-16 bg-gray-50">
+        <section className="py-10 bg-gray-50">
           <div className="container mx-auto px-6">
             <div className="max-w-2xl mx-auto text-center bg-white rounded-2xl p-12 shadow-lg">
               <h2 className="text-3xl font-bold text-black mb-4">Digital Marketing Pricing</h2>
@@ -743,7 +743,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* Contact Form Section */}
-        <section className="py-24 bg-yellow-400">
+        <section className="py-14 bg-yellow-400">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl mx-auto">
               <div className="text-center mb-12">
@@ -928,7 +928,7 @@ ${formData.message || "No additional details provided"}
         </section>
 
         {/* CTA Section */}
-        <section className="py-24 bg-black">
+        <section className="py-14 bg-black">
           <div className="container mx-auto px-6 text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
               Ready to Dominate Digital?
